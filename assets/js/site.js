@@ -53,7 +53,7 @@
         if (status) {
           status.className = 'form-status error';
           status.textContent = (err && err.message ? err.message + ' ' : '') +
-            'Please try again, or email administration@avonchurch.org or call (317) 272-6289.';
+            'Please try again, or email admin@avonchurch.org or call (317) 272-6289.';
         }
         if (btn) { btn.disabled = false; btn.textContent = label; }
       });
